@@ -1,3 +1,7 @@
+> **HifzAI has a new version.** This Whisper-based version is no longer developed. HifzAI 2.0 hears every sound
+> on your phone, marks a slip the moment you say it, and keeps your voice on the device:
+> **[github.com/UmairBasharti/hifz-v2](https://github.com/UmairBasharti/hifz-v2)**
+
 # HifzAI — Free, Open-Source Quran Memorization
 
 [![CI](https://github.com/UmairBasharti/hifzquran/actions/workflows/ci.yml/badge.svg)](https://github.com/UmairBasharti/hifzquran/actions/workflows/ci.yml)
